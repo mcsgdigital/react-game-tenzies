@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-game-tenzies/static/css/main.70a3a1bf.css",
+    "main.js": "/react-game-tenzies/static/js/main.fef4b3d1.js",
+    "index.html": "/react-game-tenzies/index.html",
+    "main.70a3a1bf.css.map": "/react-game-tenzies/static/css/main.70a3a1bf.css.map",
+    "main.fef4b3d1.js.map": "/react-game-tenzies/static/js/main.fef4b3d1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.70a3a1bf.css",
+    "static/js/main.fef4b3d1.js"
+  ]
+}
