@@ -1,0 +1,61 @@
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #F5F5F5;
+    height: 100%;
+    border-radius: 5px;
+    font-family: Karla, sans-serif;
+}
+
+.game-description{
+  width: 250px;
+  text-align: center;
+}
+
+h1{
+  color: black;
+  text-align: center;
+}
+
+p{
+  color: #333333;
+  margin: 0 0 20px 0;
+}
+
+.dice-container {
+  display: grid;
+  grid-template-columns: repeat(5, 0fr); /* 5 columns of equal width */
+  grid-template-rows: repeat(2, auto);  /* 2 rows with automatic height */
+  gap: 10px; /* Add spacing between dice */
+  justify-content: center; /* Center the grid horizontally */
+  align-items: center; /* Center the grid vertically */
+  padding: 20px; /* Add padding around the container */
+  justify-items: center;
+}
+
+.roll-dice-button{
+  background-color: #5035FF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.3s ease;
+  width: fit-content;
+  margin-bottom: 50px;
+}
+
+.sr-only {
+  width: 300px;
+  height: fit-content;
+  margin: 10px;
+}
+
+.sr-only > p{
+  width: 100%;
+  text-align: center;
+  font-weight: bold;
+}
